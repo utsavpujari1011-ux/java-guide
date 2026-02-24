@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Learning Portal | Masterclass</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #5382a1; 
+            --secondary: #f89820; 
+            --dark: #1e272e;
+            --light: #ffffff;
+            --accent: #00d2d3;
+            --bg: #f0f2f5;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            background-color: var(--bg);
+            color: #2f3542;
+            scroll-behavior: smooth;
+        }
+
+        /* Sidebar Navigation */
+        nav {
+            width: 280px;
+            height: 100vh;
+            background: var(--dark);
+            color: white;
+            position: fixed;
+            padding: 30px 20px;
+            box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+        }
+
+        nav h2 { color: var(--secondary); font-size: 1.5rem; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 1px; }
+        nav ul { list-style: none; padding: 0; }
+        nav ul li { margin: 25px 0; }
+        nav ul li a { color: #d1d8e0; text-decoration: none; font-size: 1.1rem; display: flex; align-items: center; transition: 0.3s; }
+        nav ul li a i { margin-right: 15px; width: 20px; text-align: center; }
+        nav ul li a:hover { color: var(--secondary); transform: translateX(5px); }
+
+        /* Main Content Area */
+        main {
+            margin-left: 320px;
+            padding: 50px;
+            max-width: 1000px;
+        }
+
+        .level-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        .card {
+            background: var(--light);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-top: 6px solid var(--primary);
+        }
+
+        h1 { font-size: 2.5rem; color: var(--dark); margin-bottom: 10px; }
+        h2 { font-size: 1.8rem; margin-top: 0; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h3 { color: var(--primary); margin-top: 25px; }
+
+        p { line-height: 1.8; font-size: 1.05rem; color: #57606f; }
+
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+        .sub-card { 
+            background: #f8f9fa; 
+            padding: 20px; 
+            border-radius: 10px; 
+            border-left: 4px solid #d1d8e0;
+        }
+
+        code {
+            background: #2d3436;
+            color: #dfe6e9;
+            padding: 25px;
+            display: block;
+            border-radius: 10px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.95rem;
+            overflow-x: auto;
+            border: 1px solid #000;
+        }
+
+        .history-box {
+            border-left: 4px solid var(--secondary);
+            padding-left: 20px;
+            margin: 20px 0;
+            background: #fff9f1;
+            padding: 15px;
+        }
+
+        .info-tag {
+            background: #e1f5fe;
+            color: #01579b;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        footer { text-align: center; padding: 40px 0; color: #a4b0be; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2><i class="fas fa-coffee"></i> Java Path</h2>
+    <ul>
+        <li><a href="#level1"><i class="fas fa-landmark"></i> Level 1: Foundations</a></li>
+        <li><a href="#level2"><i class="fas fa-microchip"></i> Level 2: Core Logic</a></li>
+        <li><a href="#level3"><i class="fas fa-cubes"></i> Level 3: Architecture</a></li>
+    </ul>
+</nav>
+
+<main>
+    <header>
+        <h1>Become a Java Developer</h1>
+        <p>A step-by-step guide from the history of computing to your first lines of code.</p>
+    </header>
+
+    <section id="level1">
+        <div class="level-badge">Level 1: History & Environment</div>
+        <div class="card">
+            <h2>The Evolution of Programming</h2>
+            <p>To understand Java, we must understand the journey of how humans learned to talk to machines.</p>
+            
+            <div class="history-box">
+                <h3>The Early Era (1843 - 1970)</h3>
+                <p>It started with <strong>Ada Lovelace</strong>, who imagined that machines could follow general instructions. By the 1950s, <strong>FORTRAN</strong> allowed scientists to use math formulas. In 1972, <strong>C</strong> was created—it was fast but hard to use because you had to manually manage the computer's memory chip.</p>
+            </div>
+
+            <div class="history-box" style="border-left-color: var(--accent); background: #f0ffff;">
+                <h3>The Modern Era (1995 - 2026)</h3>
+                <p>In 1995, <strong>Java</strong> changed everything with its <em>"Virtual Machine" (JVM)</em>. Instead of writing code for a specific computer, you wrote it for the JVM. Today, Java is the backbone of banking, Android apps, and massive enterprise systems because it is "Memory Safe" and highly reliable.</p>
+            </div>
+
+            
+
+            <h3>Choosing Your IDE (Integrated Development Environment)</h3>
+            <p>You don't write code in Notepad. You use an IDE, which is like "Microsoft Word for Programmers."</p>
+            <div class="grid">
+                <div class="sub-card">
+                    <h4><i class="fas fa-seedling" style="color: #27ae60;"></i> BlueJ</h4>
+                    <p>Designed for teaching. It uses a graphical interface to show how <strong>Classes</strong> and <strong>Objects</strong> look. Best for your first 48 hours of learning.</p>
+                </div>
+                <div class="sub-card" style="border-left-color: var(--secondary);">
+                    <h4><i class="fas fa-rocket" style="color: var(--secondary);"></i> IntelliJ IDEA</h4>
+                    <p>The "Industry Standard." It has an intelligent AI that corrects your grammar as you type. Use this once you understand basic math in code.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="level2">
+        <div class="level-badge" style="background: #27ae60;">Level 2: Logic & Thinking</div>
+        <div class="card" style="border-top-color: #27ae60;">
+            <h2>Clearing the Basics</h2>
+            <p>Before you build an app, you must learn how the computer stores data and makes decisions.</p>
+
+            <div class="grid">
+                <div class="sub-card">
+                    <h3>2.1 Data Storage (Variables)</h3>
+                    <p>Data types tell Java what kind of information you are using:</p>
+                    <ul>
+                        <li><span class="info-tag">int</span> - Whole numbers (e.g., <code>int apples = 5;</code>)</li>
+                        <li><span class="info-tag">double</span> - Decimal numbers (e.g., <code>double price = 19.99;</code>)</li>
+                        <li><span class="info-tag">String</span> - Text sentences (e.g., <code>String name = "Alex";</code>)</li>
+                    </ul>
+                </div>
+                <div class="sub-card">
+                    <h3>2.2 Flow Control (Logic)</h3>
+                    <p>Control flow determines which path the program takes:</p>
+                    <ul>
+                        <li><strong>If-Statements:</strong> "If the user is logged in, show the profile."</li>
+                        <li><strong>For-Loops:</strong> "Repeat this action 10 times."</li>
+                        <li><strong>Boolean Logic:</strong> True or False checks.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <section id="level3">
+        <div class="level-badge" style="background: var(--secondary);">Level 3: Program Structure</div>
+        <div class="card" style="border-top-color: var(--secondary);">
+            <h2>The Anatomy of a Java Program</h2>
+            <p>Every Java program has a "Skeleton." You must follow this structure or the program will not run.</p>
+            
+            <code>
+<span style="color: #61afef;">// Every file needs a Class (The Outer Container)</span><br>
+<span style="color: #c678dd;">public class</span> <span style="color: #e5c07b;">Main</span> { <br><br>
+&nbsp;&nbsp;<span style="color: #61afef;">// The 'Main' Method is the Entry Point (The Doorway)</span><br>
+&nbsp;&nbsp;<span style="color: #c678dd;">public static void</span> <span style="color: #61afef;">main</span>(String[] args) { <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #61afef;">// This line prints text to the screen</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<span style="color: #98c379;">"Success! You are a Java coder."</span>); <br><br>
+&nbsp;&nbsp;} <span style="color: #7f848e;">// End of Method</span><br>
+} <span style="color: #7f848e;">// End of Class</span>
+            </code>
+
+            
+
+            <h3>Deep Breakdown:</h3>
+            <ul>
+                <li><strong>The Class:</strong> Think of this as the "Project Title." The file name must match this name.</li>
+                <li><strong>Public Static Void Main:</strong> This is a special command that tells the computer: <em>"Start reading here!"</em></li>
+                <li><strong>Curly Brackets { }:</strong> These define the boundaries. Everything inside the brackets belongs to the section above it.</li>
+                <li><strong>Semicolons (;):</strong> These are like full stops in a sentence. They tell Java the instruction is finished.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>Built for the next generation of Java Developers | © 2026</p>
+    </footer>
+</main>
+
+</body>
+</html>
